@@ -1,8 +1,3 @@
-
-
-# Farma
-Ferramenta de Autoria para a Remediação de erros com Mobilidade na Aprendizagem.
-
 ## Pré-requisitos
 
 ```
