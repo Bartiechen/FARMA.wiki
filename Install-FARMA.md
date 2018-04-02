@@ -1,32 +1,35 @@
-Pré-requisitos
-nodejs
-libpq-dev
-postgresql
-postgresql-contrib
-Instalação
-Clone o repositório do projeto utilizando o comando
+## Prerequisite
+* > nodejs
+* > libpq-dev
+* > postgresql
+* > postgresql-contrib
+## Instalation
+Clone the project repository using the command
 
-git clone https://github.com/dmarczal/FARMA.git
-Instalar as gems necessárias
+`git clone https://github.com/dmarczal/FARMA.git`
+## The project need this gems
 
-Executar gem bundler install
-Executar bundle install
-Configure as váriaveis de ambiente
+`Run gem bundler install`
+
+`Run bundle install`
+
+## Set the Environment variables
 
     export GMAIL_USERNAME=username
     export GMAIL_PASSWORD=senha
 
     export FARMA_DATABASE_USERNAME=username
     export FARMA_DATABASE_PASSWORD=senha
+***
 
-Instalar Yarn
 
-Atualizar NodeJs
+## Install Yarn
 
-Executar sudo npm cache clean -f
-Executar sudo npm install -g n
-Executar sudo n stable
-Yarn
+  Atualizar NodeJs
+**   Executar sudo npm cache clean*f
+*    Executar sudo npm install*g n
+*    Executar sudo n stable
+* Yarn
 
 Executar yarn install
 `
