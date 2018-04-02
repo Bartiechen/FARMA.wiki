@@ -25,23 +25,25 @@ Clone the project repository using the command
 
 ## Install Yarn
 
-  Atualizar NodeJs
-**   Executar sudo npm cache clean*f
-*    Executar sudo npm install*g n
-*    Executar sudo n stable
+* Update NodeJs
+
+  * Run `sudo npm cache clean -f`
+  * Run `sudo npm install -g n`
+  * Run `sudo n stable`
 * Yarn
 
-Executar yarn install
-`
+  * Run `yarn install`
 
-Crie banco e as tabelas do banco de dados
+## Create database and tables
 
-Executar rails db:create
-Executar rails db:migrate
-Criar as páginas Sobre e Contato
+* DB: Run `rails db:create`
+* Table: Run `rails db:migrate`
 
-Executar o comando rails db:seed
-Levante o servidor e acesse a aplicação
+## Seed your DB
 
-Execute rails s
-Acesse a FARMA
+Run `rails db:seed`
+
+Start server and access de application
+
+Run `rails s`
+[FARMA](localhost:3000/FARMA)
