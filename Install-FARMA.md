@@ -1,8 +1,10 @@
 ## Prerequisite
-* > nodejs
-* > libpq-dev
-* > postgresql
-* > postgresql-contrib
+```
+nodejs
+libpq-dev
+postgresql
+postgresql-contrib
+```
 ## Instalation
 Clone the project repository using the command
 
