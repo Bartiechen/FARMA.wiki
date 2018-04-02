@@ -43,7 +43,7 @@ Clone the project repository using the command
 
 Run `rails db:seed`
 
-Start server and access de application
+## Start server and access de application
 
 Run `rails s`
-[FARMA](localhost:3000/FARMA)
+[FARMA](localhost:3000)
