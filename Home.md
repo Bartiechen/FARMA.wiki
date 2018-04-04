@@ -5,7 +5,13 @@ Ferramenta de Autoria para a Remediação de erros com Mobilidade na Aprendizage
 Authoring Tool for Remediation of Errors with Mobility in Learning).
 
 
-### Como Instalar o FARMA / How do install FARMA
+### Como instalar a FARMA / How do install FARMA
 
 * [Como instalar](https://github.com/Bartiechen/FARMA/wiki/Instalar-FARMA)
 * [How do Install](https://github.com/Bartiechen/FARMA/wiki/Install-FARMA)
+
+
+### Como contribuir com a FARMA / How do contribute FARMA
+
+* [Como contribuir](#)
+* [How do contribute](#)
