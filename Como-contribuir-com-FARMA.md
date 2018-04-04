@@ -29,4 +29,17 @@ Agora temos dois repositorios em disco:
 1. o _**origin**_, que aponta para seu fork do projeto no GitHub. Você tem acesso de leitura e gravação nesse remoto.
 2. o _**upstream**_, que aponta para o repositório principal do projeto no GitHub. Você só tem acesso de leitura nesse remoto.
 
+## Desenvolvendo sua contribuição
+Vá para a branch master
+
+ Executar `git checkout master`
+
+Atualize os dois repositórios
+
+ Executar `git pull upstream master && git push origin master`
+
+Crie sua branch para desenvolver as contribuições 
+
+ Executar `git checkout -b hotfix/readme-update`
+
 
