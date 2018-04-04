@@ -38,8 +38,15 @@ Atualize os dois repositórios
 
  Executar `git pull upstream master && git push origin master`
 
-Crie sua branch para desenvolver as contribuições 
+Crie sua branch para desenvolver as contribuições defina um nome que lembre o que você está desenvolvendo 
 
- Executar `git checkout -b hotfix/readme-update`
+ Executar `git checkout -b name-your-branch`
 
+## Criando Pull Request
+
+Após terminar de desenvolver você precisa enviar uma requisição para que sua contribuição seja adicionada ao diretório principal, para isso utilizamos o pull request.
+
+ Executar `git push -u origin name-your-branch`
+
+Após feito isso no seu fork irá ser criado a sua branch  
 
