@@ -11,7 +11,7 @@ Clone the project repository using the command
 `git clone https://github.com/dmarczal/FARMA.git`
 ## The project need this gems
 
-`Run gem bundler install`
+`Run gem install bundler`
 
 `Run bundle install`
 
