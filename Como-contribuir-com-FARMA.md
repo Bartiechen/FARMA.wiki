@@ -46,9 +46,19 @@ Crie sua branch para desenvolver as contribuições defina um nome que lembre o 
 
 Após terminar de desenvolver você precisa enviar uma requisição para que sua contribuição seja adicionada ao diretório principal, para isso utilizamos o pull request.
 
+Primeiro adicionar suas mudanças
+ Executar `git add .`
+
+Primeiro commit as mudanças, coloque uma mensagem para definir o que foi feito
+
+ Executar `git commit -m "Your message"`
+
+Enviar suas mudanças
+
  Executar `git push -u origin name-your-branch`
 
 O comando cria um branch em seu projeto no GitHub. A flag -u faz a amarração desse branch com seu remoto; assim, no futuro, você pode simplesmente digitar git push origin.
 
 Volte ao navegador e acesse o fork do seu projeto (https://github.com/YourUser/FARMA) e você verá que seu novo branch está listado no topo com um conveniente botão “Compare & pull request”
 
+![](https://snag.gy/J3q6LY.jpg)
