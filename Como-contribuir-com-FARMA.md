@@ -47,6 +47,7 @@ Crie sua branch para desenvolver as contribuições defina um nome que lembre o 
 Após terminar de desenvolver você precisa enviar uma requisição para que sua contribuição seja adicionada ao diretório principal, para isso utilizamos o pull request.
 
 Primeiro adicionar suas mudanças
+
  Executar `git add .`
 
 Primeiro commit as mudanças, coloque uma mensagem para definir o que foi feito
