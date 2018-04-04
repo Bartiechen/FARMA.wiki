@@ -8,4 +8,4 @@ Authoring Tool for Remediation of Errors with Mobility in Learning).
 ### Como Instalar o FARMA / How do install FARMA
 
 * [Como instalar](https://github.com/Bartiechen/FARMA/wiki/Instalar-FARMA)
-* [How do Install](#)
+* [How do Install](https://github.com/Bartiechen/FARMA/wiki/Install-FARMA)
