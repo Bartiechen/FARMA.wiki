@@ -16,7 +16,7 @@ postgresql-contrib
  Instalar as gems necessárias
    
 
- - Executar `gem bundler install`
+ - Executar `gem install bundler`
  - Executar `bundle install`
 
  Configure as váriaveis de ambiente    
