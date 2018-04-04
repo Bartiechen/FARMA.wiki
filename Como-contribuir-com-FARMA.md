@@ -48,5 +48,7 @@ Após terminar de desenvolver você precisa enviar uma requisição para que sua
 
  Executar `git push -u origin name-your-branch`
 
-Após feito isso no seu fork irá ser criado a sua branch  
+O comando cria um branch em seu projeto no GitHub. A flag -u faz a amarração desse branch com seu remoto; assim, no futuro, você pode simplesmente digitar git push origin.
+
+Volte ao navegador e acesse o fork do seu projeto (https://github.com/YourUser/FARMA) e você verá que seu novo branch está listado no topo com um conveniente botão “Compare & pull request”
 
