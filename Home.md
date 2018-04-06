@@ -14,4 +14,4 @@ Authoring Tool for Remediation of Errors with Mobility in Learning).
 ### Como contribuir com a FARMA / How do contribute FARMA
 
 * [Como contribuir](https://github.com/Bartiechen/FARMA/wiki/Como-contribuir-com-FARMA)
-* [How do contribute](#)
+* [How do contribute](https://github.com/Bartiechen/FARMA/wiki/How-do-contribute-with-FARMA)
