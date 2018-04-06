@@ -50,7 +50,7 @@ Primeiro adicionar suas mudanças
 
  Executar `git add .`
 
-Primeiro commit as mudanças, coloque uma mensagem para definir o que foi feito
+Primeiro commite as suas mudanças, coloque uma mensagem para definir o que foi feito
 
  Executar `git commit -m "Your message"`
 
@@ -58,13 +58,13 @@ Enviar suas mudanças
 
  Executar `git pull upstream master && git push -u origin name-your-branch`
 
-O comando cria um branch em seu projeto no GitHub. A flag -u faz a amarração desse branch com seu remoto; assim, no futuro, você pode simplesmente digitar git push origin.
+O comando cria um branch em seu projeto/fork no GitHub. A flag -u faz a amarração desse branch com seu remoto; assim, no futuro, você pode simplesmente digitar git push origin.
 
 Volte ao navegador e acesse o fork do seu projeto (https://github.com/YourUser/FARMA) e você verá que seu novo branch está listado no topo com um conveniente botão “Compare & pull request”
 
 ![](https://snag.gy/J3q6LY.jpg)
 
-Após isso você pode enviar um comentário sobre o seu pull request
+Após clicar em "Compare & pull request" você pode enviar um comentário sobre o seu pull request
 
 ![](https://d1ro8r1rbfn3jf.cloudfront.net/ms_22052/IdcqSQTxjQphPchITKgrtrSnrtJGQe/Comparing%2Bmaster...foo-bar%2B%25C2%25B7%2Bkevinburke%252Frequest%2B2015-08-30%2B17-37-30.png?Expires=1523120517&Signature=BodIpZZ8l7jF1rZa6Cs7mwPM04E79B-QyLtCpbBNpnNI5Qg00DZWhS~RRqOPFkBhs5ReiriM56NviG80DgUppn4S39VINbOw9d0Y0vpRATotADf5oy9vu2SqNC4-lKWWaSdv3pF66vuSfO2~OWLppiBnTtQ-3nUntF-h999LgLig5Q0yNw8gMAZM-jtZ0js0VgeXcEswDJQAetg9ZCA87eAqO84sV0XLeixi9s8LAkmXTC~On49VWnDiB2GXflLSwIyhwPCj5KJTUcu5KdTno41ReNAMX16J5azeTqMeATQUrlflTREh7lh32GSi4VVODLiMek4rb9MgH6MXGFI7QA__&Key-Pair-Id=APKAJHEJJBIZWFB73RSA)
 
