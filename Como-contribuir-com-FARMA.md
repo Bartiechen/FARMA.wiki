@@ -38,7 +38,7 @@ Atualize os dois repositórios
 
  Executar `git pull upstream master && git push origin master`
 
-Crie sua branch para desenvolver as contribuições defina um nome que lembre o que você está desenvolvendo 
+Crie sua branch para desenvolver as suas contribuições, defina um nome que lembre o que você está desenvolvendo. 
 
  Executar `git checkout -b name-your-branch`
 
