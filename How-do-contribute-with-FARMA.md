@@ -41,32 +41,33 @@ Update the two repositories
 
 Create your branch to develop your contributions, define a name that reminds you of what you are developing. 
 
- Executar `git checkout -b name-your-branch`
+ Run `git checkout -b name-your-branch`
 
-## Criando Pull Request
+## Creating Pull Request
 
 After finishing developing you need to submit a request for your contribution to be added to the main repository, for this we use the pull request.
 
-Primeiro adicionar suas mudanças
+First add your changes
 
- Executar `git add .`
+ Run `git add .`
 
-Primeiro commit as mudanças, coloque uma mensagem para definir o que foi feito
+First commit your changes, put a message to define what was done
 
- Executar `git commit -m "Your message"`
+ Run `git commit -m "Your message"`
 
-Enviar suas mudanças
+Send your changes
 
- Executar `git pull upstream master && git push -u origin name-your-branch`
+ Run `git pull upstream master && git push -u origin name-your-branch`
 
-O comando cria um branch em seu projeto no GitHub. A flag -u faz a amarração desse branch com seu remoto; assim, no futuro, você pode simplesmente digitar git push origin.
+The command creates a branch in your project / fork in GitHub. The -u flag binds this branch to its remote; so in the future, you can simply type git push origin.
 
-Volte ao navegador e acesse o fork do seu projeto (https://github.com/YourUser/FARMA) e você verá que seu novo branch está listado no topo com um conveniente botão “Compare & pull request”
+Go back to the browser and access your project's fork (https://github.com/YourUser/FARMA) and you'll see that your new branch is listed at the top with a convenient "Compare & pull request"
 
 ![](https://snag.gy/J3q6LY.jpg)
 
-Após isso você pode enviar um comentário sobre o seu pull request
+After clicking on "Compare & pull request" you can send a comment about your pull request
 
 ![](https://d1ro8r1rbfn3jf.cloudfront.net/ms_22052/IdcqSQTxjQphPchITKgrtrSnrtJGQe/Comparing%2Bmaster...foo-bar%2B%25C2%25B7%2Bkevinburke%252Frequest%2B2015-08-30%2B17-37-30.png?Expires=1523120517&Signature=BodIpZZ8l7jF1rZa6Cs7mwPM04E79B-QyLtCpbBNpnNI5Qg00DZWhS~RRqOPFkBhs5ReiriM56NviG80DgUppn4S39VINbOw9d0Y0vpRATotADf5oy9vu2SqNC4-lKWWaSdv3pF66vuSfO2~OWLppiBnTtQ-3nUntF-h999LgLig5Q0yNw8gMAZM-jtZ0js0VgeXcEswDJQAetg9ZCA87eAqO84sV0XLeixi9s8LAkmXTC~On49VWnDiB2GXflLSwIyhwPCj5KJTUcu5KdTno41ReNAMX16J5azeTqMeATQUrlflTREh7lh32GSi4VVODLiMek4rb9MgH6MXGFI7QA__&Key-Pair-Id=APKAJHEJJBIZWFB73RSA)
 
-Feito isso é só esperar o administrador do repositório de origem aceitar ou recusar, se recusado lembre-se de sempre chegar as mensagens que irão vir junto com a recusa, nelas sempre estarão presentes os motivos da recusa.
+
+If this is done, wait until the administrator of the source repository accepts or refuses, if you refuse to remember to always get the messages that will come along with the refusal, they will always be present in the reasons for the refusal.
