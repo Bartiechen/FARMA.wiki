@@ -56,7 +56,7 @@ Primeiro commit as mudanças, coloque uma mensagem para definir o que foi feito
 
 Enviar suas mudanças
 
- Executar `git push -u origin name-your-branch`
+ Executar `git pull upstream master && git push -u origin name-your-branch`
 
 O comando cria um branch em seu projeto no GitHub. A flag -u faz a amarração desse branch com seu remoto; assim, no futuro, você pode simplesmente digitar git push origin.
 
