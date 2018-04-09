@@ -9,23 +9,21 @@ postgresql-contrib
 Clone the project repository using the command
 
 `git clone https://github.com/dmarczal/FARMA.git`
-## The project need this gems
+### The project need this gems
 
 `Run gem install bundler`
 
 `Run bundle install`
 
-## Set the Environment variables
+### Set the Environment variables
 
-    export GMAIL_USERNAME=username
-    export GMAIL_PASSWORD=senha
+In the FARMA directory there is an .env.example file, change the name to .env, and enter the information for your database.
 
-    export FARMA_DATABASE_USERNAME=username
-    export FARMA_DATABASE_PASSWORD=senha
-***
+> FARMA_DATABASE_USERNAME=user
 
+> FARMA_DATABASE_PASSWORD=pwd
 
-## Install Yarn
+### Install Yarn
 
 * Update NodeJs
 
@@ -36,12 +34,12 @@ Clone the project repository using the command
 
   * Run `yarn install`
 
-## Create database and tables
+### Create database and tables
 
 * DB: Run `rails db:create`
 * Table: Run `rails db:migrate`
 
-## Seed your DB
+### Seed your DB
 
 Run `rails db:seed`
 
