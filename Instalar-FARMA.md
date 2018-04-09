@@ -20,14 +20,13 @@ postgresql-contrib
  - Executar `bundle install`
 
  Configure as váriaveis de ambiente    
-```
-    export GMAIL_USERNAME=username
-    export GMAIL_PASSWORD=senha
+ No diretorio do FARMA existe um arquivo .env.example, altere o nome para .env e coloque as iformações do seu banco.
 
-    export FARMA_DATABASE_USERNAME=username
-    export FARMA_DATABASE_PASSWORD=senha
+ > FARMA_DATABASE_USERNAME=user
 
-```
+>  FARMA_DATABASE_PASSWORD=pwd
+
+
  Instalar Yarn
  - Atualizar NodeJs
    - Executar `sudo npm cache clean -f`
